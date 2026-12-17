@@ -64,6 +64,7 @@
     <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
     <maven-war-plugin.version>3.5.1</maven-war-plugin.version>
     <openapi-generator-maven-plugin.version>7.27.0</openapi-generator-maven-plugin.version>
+    <properties-maven-plugin.version>1.5.0</properties-maven-plugin.version>
     <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <spring-boot.version>4.2.0</spring-boot.version>
     <geotools.version>35.2</geotools.version>
@@ -242,6 +243,11 @@
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>build-helper-maven-plugin</artifactId>
           <version>${build-helper-maven-plugin.version}</version>
+        </plugin>
+        <plugin>
+          <groupId>org.codehaus.mojo</groupId>
+          <artifactId>properties-maven-plugin</artifactId>
+          <version>${properties-maven-plugin.version}</version>
         </plugin>
 
         <plugin>
